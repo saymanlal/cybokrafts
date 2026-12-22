@@ -77,7 +77,7 @@ const METRICS = [
 ];
 
 const STATS = [
-  { value: "2,847", label: "Nodes Online",  color: "#2563eb" },
+  { value: "5", label: "Nodes Online",  color: "#2563eb" },
   { value: "99.7%", label: "Uptime SLA",    color: "#059669" },
   { value: "<50ms", label: "AI Latency",    color: "#7c3aed" },
   { value: "6 MW",  label: "Power Saved",   color: "#d97706" },
@@ -823,7 +823,7 @@ export default function HeroSection() {
               padding: "8px 20px", borderTop: "1px solid #f1f5f9", background: "#fafbfc",
             }}>
               <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 9, color: "#94a3b8" }}>
-                2,847 NODES · INDIA GRID · LAST SYNC: {clock}
+                5 NODES · INDIA GRID · LAST SYNC: {clock}
               </span>
               <span className="animate-pulse" style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 9, color: tab.color }}>
                 ● LIVE
